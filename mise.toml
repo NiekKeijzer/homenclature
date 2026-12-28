@@ -2,7 +2,7 @@
 go = "1.27"
 node = "26" # npm installs HTMX and the Sora font, see package.json
 jq = "1.8.2" # used by .claude/hooks/go-check.sh
-air = "1.67" # live reload for `mise run dev`
+air = "1.68.0" # live reload for `mise run dev`
 
 [env]
 '_'.file = { path = ".env" }
